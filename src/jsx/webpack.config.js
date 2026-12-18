@@ -1,9 +1,9 @@
 /**
  * create script.js from jsx/script.js
- * 
+ *
  * Compile automatically during development
  * > cd jsx/
- * > `npm bin`/webpack --config webpack.config.js --mode development --watch
+ * > webpack --config webpack.config.js --mode development --watch
  */
 var path = require('path');
 module.exports = {
@@ -14,15 +14,7 @@ module.exports = {
     },
     resolve: {
       modules: [__dirname, "node_modules"]
-    },
-    module: {
-      rules: [{
-        test: /\.js?$/,
-        exclude: /node_modules/,
-        loader: 'babel-loader',
-        query: {
-          plugins: ["babel-plugin-transform-decorators-legacy"]
-        }
-      }]
     }
+    // No babel-loader: the sources are plain ES6 modules
+    // (no JSX, no decorators), so webpack alone can bundle them.
 }

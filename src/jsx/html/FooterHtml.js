@@ -9,7 +9,7 @@ export default function() {
 			<a target="_blank" href="/readme.html">Getting started</a>
 		</div><!-- .col-3 -->
 		<div class="col-9 col-lg-auto mt-3 mt-lg-0 text-center">
-			Thanks for visiting! @author <a target="_blank" href="https://facebook.com/hinowa">facebook.com/hinowa</a>
+			Thanks for visiting! @author <a target="_blank" href="https://mochihashi.com/">mochihashi</a>
 		</div><!-- .col-9 -->
 	</div><!-- .row -->
 </div><!-- .container -->
